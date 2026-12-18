@@ -16,9 +16,9 @@ steps:
       tags: [latest, "${CI_COMMIT_SHA}"]
 
   deploy-apps:
-    # compose-deploy:5, pinned by digest (homelab#55): a registry write must not be able to
+    # compose-deploy:7, pinned by digest (homelab#55): a registry write must not be able to
     # swap the image that holds the deploy secrets.
-    image: docker-registry.hlab.codepilot.cl/compose-deploy@sha256:7d671c3dd20122a39d1fd40b6e643cd43d3c3127eb00e9f8ddeae1c8fc6e54eb
+    image: docker-registry.hlab.codepilot.cl/compose-deploy@sha256:85c1dab6345c0199169a5952aa1911ecd0a47ec9025220a7f8014d48bd97157b
     # settings, not environment: a plugin step is the only kind that may use
     # the image-filtered deploy secrets (homelab#62).
     settings:
